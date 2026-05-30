@@ -1,0 +1,1 @@
+# neointec-brand-assets
